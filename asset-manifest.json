@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ricardogarcia2604/recetas-spa.git/static/css/main.9bde2a46.css",
+    "main.js": "/ricardogarcia2604/recetas-spa.git/static/js/main.ccca57ef.js",
+    "index.html": "/ricardogarcia2604/recetas-spa.git/index.html",
+    "main.9bde2a46.css.map": "/ricardogarcia2604/recetas-spa.git/static/css/main.9bde2a46.css.map",
+    "main.ccca57ef.js.map": "/ricardogarcia2604/recetas-spa.git/static/js/main.ccca57ef.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9bde2a46.css",
+    "static/js/main.ccca57ef.js"
+  ]
+}
